@@ -24,7 +24,7 @@ By Mark Sturdevant and Siva Anne
 
 # Demo
 
-* Example analysis notebook: http://nbviewer.jupyter.org/github/IBM/db2-event-store-clickstream/blob/TODO/data/examples/analyze_clickstream_events.ipynb
+* Example analysis notebook: http://nbviewer.jupyter.org/github/IBM/db2-event-store-clickstream/blob/master/data/examples/analyze_clickstream_events.ipynb
 
 # Video
 
@@ -49,7 +49,6 @@ When the reader has completed this code pattern, they will understand how to:
 2. Run a Jupyter Notebook using Scala to ingest data from the CSV file into Event Store
 3. Run a Jupyter Notebook using Scala and the Brunel visualization language to analyze the data from Event Store
 
-
 # Included components
 * [IBM Db2 Event Store](https://www.ibm.com/us-en/marketplace/db2-event-store): In-memory database optimized for event-driven data processing and analysis.
 * [Jupyter Notebook](http://jupyter.org/): An open source web application that allows you to create and share documents that contain live code, equations, visualizations, and explanatory text.
@@ -64,7 +63,6 @@ When the reader has completed this code pattern, they will understand how to:
 # Blog
 
 * TODO
-
 
 # Links
 * [**Ingest and Analyze Streaming Event Data at Scale with IBM Db2 EventStore**](http://www.ibmbigdatahub.com/blog/ingest-and-analyze-streaming-event-data-scale-ibm-eventstore)
