@@ -36,7 +36,7 @@ In this Code Pattern, we will see how a retail business uses IBM Db2 Event Store
 
 Sample notebooks demonstrate the use case of clickstream analysis with IBM Db2 Event Store using Scala APIs to ingest and analyze web event data. IBM Db2 Event Store offers high-speed ingestion and real-time analytics for large volumes of streaming data. The platform enables event-driven applications to persist event data at scale and powers high performance Spark analytics on all data for quick insights.
 
-Using Spark SQL and Brunel visualizations, interactive charts show the popularity of product lines, products, and features -- based on page hits and time spent on web pages. A view of the customer's most recent interests and activity over time is shown by drilling down to a specific user's activity. 
+Using Spark SQL and Brunel visualizations, interactive charts show the popularity of product lines, products, and features -- based on page hits and time spent on web pages. A view of a specific customer's most recent interests and activity over time is shown by drilling down to that customer's activity.
 
 When the reader has completed this code pattern, they will understand how to:
 
