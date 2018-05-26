@@ -28,7 +28,7 @@ By Mark Sturdevant and Siva Anne
 
 # Video
 
-* TODO
+* https://www.youtube.com/watch?v=XJmRDmZ6VDs
 
 # Overview
 
@@ -66,7 +66,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Blog
 
-* TODO
+* http://developer.ibm.com/code/?p=37788&preview=1&_ppp=99a074a66f
 
 # Links
 * [**Ingest and Analyze Streaming Event Data at Scale with IBM Db2 EventStore**](http://www.ibmbigdatahub.com/blog/ingest-and-analyze-streaming-event-data-scale-ibm-eventstore)
